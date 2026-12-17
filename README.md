@@ -1,6 +1,8 @@
-![Contesto: vedere cosa riempie la memoria di Claude Code](docs/immagini/copertina.png)
+![Filo: svuoti la sessione, non perdi il filo](docs/immagini/copertina.png)
 
-# Contesto
+# Filo
+
+**Svuoti la sessione, non perdi il filo.**
 
 **Strumenti per vedere cosa c'è nel contesto di una sessione di Claude Code, decidere quando svuotarlo e ripartire senza rispiegare il lavoro.**
 
@@ -49,7 +51,7 @@ Questa repo è documentazione di un lavoro, **non un pacchetto da installare**: 
 
 - [Il ragionamento](docs/RAGIONAMENTO.md): domande, prove, errori, scelte
 - [Architettura e dati](docs/ARCHITETTURA.md)
-- [Scheda in PDF](docs/Contesto-scheda.pdf)
+- [Scheda in PDF](docs/Filo-scheda.pdf)
 
 ---
 
